@@ -34,3 +34,4 @@ frontend/  src/main.jsx, App.jsx, index.css
 ## Flow
 Login -> backend checks email + password -> sends user back ->
 frontend saves it in localStorage -> ProtectedRoute reads localStorage.
+# simple-app
